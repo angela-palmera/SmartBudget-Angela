@@ -1,0 +1,15 @@
+.btn-primary, 
+.navbar__link--featured {
+    background-color: $primary-color; // Usa #43c2ef
+    color: $text-light;
+    padding: 10px 24px;
+    border-radius: 50px; // Bordes redondeados
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+    &:hover {
+        background-color: color-mix(in srgb, $primary-color, black 10%);
+    }
+}

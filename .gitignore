@@ -1,0 +1,9 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Carpetas de dependencias
+node_modules/
+
+# Archivos de configuración de VS Code
+.vscode/

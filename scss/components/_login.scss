@@ -1,0 +1,80 @@
+.login-page {
+    // Fondo Celeste
+    .bg-light-blue {
+        background-color: #DBEBFA !important;
+        height: 100vh;
+        display: flex;
+        align-items: center;    
+        justify-content: center; 
+        padding: 40px;          
+    }
+
+    // Logo
+    .login-logo-large {
+        width: 200px !important;  
+        height: auto !important;  
+        object-fit: contain;      
+        display: block;
+        margin: 0 auto;
+    }
+
+    // Contenedor del formulario
+    .login-form-container {
+        width: 100%;
+        max-width: 350px;
+        padding: 20px;
+        background-color: white; 
+    }
+
+    // Campos de texto
+    .custom-input {
+        background-color: #DBEBFA !important; 
+        border: 1px solid rgba(46, 72, 153, 0.2) !important;
+        padding: 12px !important;
+        border-radius: 8px !important;
+        color: #333 !important;
+
+        &::placeholder {
+            color: rgba(0, 0, 0, 0.4);
+        }
+
+        &:focus {
+            background-color: #DBEBFA !important;
+            border-color: #2E4899 !important;
+            box-shadow: 0 0 0 0.2rem rgba(46, 72, 153, 0.2) !important;
+            outline: none;
+        }
+    }
+
+    // Botón Azul
+    .btn-primary-custom {
+        background-color: #2E4899 !important;
+        color: #ffffff !important;
+        border: none !important;
+        padding: 14px !important;
+        border-radius: 8px !important;
+        font-weight: 600 !important;
+        display: block !important;
+        width: 100% !important;
+        margin-top: 10px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+            background-color: #1a2d66 !important;
+            color: #ffffff !important;
+        }
+    }
+
+    // Enlaces
+    a {
+        text-decoration: none !important;
+        transition: color 0.3s ease;
+        display: inline-block;
+
+        &:hover {
+            text-decoration: underline !important;
+            opacity: 0.8;
+        }
+    }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBudget - Tus finanzas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #2E4899;">
+        <div class="container"> 
+            <a class="navbar-brand" href="#">
+                <img src="image/logo navbar.png" alt="Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto pe-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#">Resumen</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Gastos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Ingresos</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light" href="index.html">Salir</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <header class="mb-5">
+            <h2 class="fw-bold">¡Hola, Angela! 💰</h2>
+            <p class="text-muted">Revisa tus finanzas hoy:</p>
+        </header>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm dashboard-card primary">
+                    <div class="card-body p-4">
+                        <h6 class="text-uppercase small fw-bold opacity-75">Tu saldo</h6>
+                        <h2 class="display-6 fw-bold mb-0">$1.550.000</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm dashboard-card success">
+                    <div class="card-body p-4">
+                        <h6 class="text-uppercase small fw-bold text-success">Ingresos del Mes</h6>
+                        <h2 class="display-6 fw-bold mb-0">$1.250.000</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm dashboard-card danger">
+                    <div class="card-body p-4">
+                        <h6 class="text-uppercase small fw-bold text-danger">Gastos del Mes</h6>
+                        <h2 class="display-6 fw-bold mb-0">$300.000</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5 class="fw-bold">Últimos movimientos</h5>
+                <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#modalNuevoMovimiento">
+                    ➕ Crea un nuevo Movimiento
+                </button>
+            </div>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table align-middle mb-0">
+                            <thead class="bg-light">
+                                <tr>
+                                    <th class="ps-4 py-3">Concepto</th>
+                                    <th class="py-3">Categoría</th>
+                                    <th class="py-3">Fecha</th>
+                                    <th class="text-end pe-4 py-3">Monto</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="ps-4 fw-medium">Sueldo</td>
+                                    <td><span class="badge bg-success-subtle text-success">Ingreso</span></td>
+                                    <td class="text-muted">31/Dic/2025</td>
+                                    <td class="text-end pe-4 fw-bold text-success">+$1.250.000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modalNuevoMovimiento" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold" id="modalLabel">Ingresar movimiento</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Concepto</label>
+                            <input type="text" class="form-control" placeholder="Ej. Pago Arriendo">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Monto</label>
+                            <div class="input-group">
+                                <span class="input-group-text">$</span>
+                                <input type="number" class="form-control" placeholder="1.000">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Categoría</label>
+                            <select class="form-select">
+                                <option selected>Seleccione</option>
+                                <option value="1">Ingreso</option>
+                                <option value="2">Alimentación</option>
+                                <option value="3">Entretención</option>
+                                <option value="4">App o servicio</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-primary-custom px-4" data-bs-dismiss="modal">
+                    Agregar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

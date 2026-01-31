@@ -1,0 +1,22 @@
+.dashboard-card {
+    border-radius: 15px !important;
+    transition: transform 0.3s ease;
+    border: none !important;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    &.primary {
+        background-color: #2E4899;
+        color: white;
+    }
+
+    &.success {
+        background-color: white !important;
+    }
+
+    &.danger {
+        background-color: white !important;
+    }
+}

@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  padding-top: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.btn-primary,
+.navbar__link--featured {
+  background-color: #2E4899;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 50px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.btn-primary:hover,
+.navbar__link--featured:hover {
+  background-color: color-mix(in srgb, #2E4899, black 10%);
+}
+
+.navbar {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  min-height: 60px;
+}
+.navbar .navbar-logo {
+  height: 30px;
+  width: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.navbar .nav-link {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  transition: color 0.3s ease;
+}
+.navbar .nav-link:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+.navbar .btn-outline-light {
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.dashboard-card {
+  border-radius: 15px !important;
+  transition: transform 0.3s ease;
+  border: none !important;
+}
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+.dashboard-card.primary {
+  background-color: #2E4899;
+  color: white;
+}
+.dashboard-card.success {
+  background-color: white !important;
+}
+.dashboard-card.danger {
+  background-color: white !important;
+}
+
+.hero-split {
+  min-height: 80vh;
+  background-color: #DBEBFA;
+  display: flex;
+  align-items: center;
+  padding: 60px 0;
+}
+.hero-split .hero-content {
+  text-align: left;
+}
+.hero-split h1 {
+  color: #333333;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.hero-split p.lead {
+  color: #666666;
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+}
+.hero-split .hero__cta {
+  background-color: #2E4899;
+  color: #ffffff;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.hero-split .hero__cta:hover {
+  background-color: rgb(34.2110552764, 53.5477386935, 113.7889447236);
+}
+.hero-split .hero-logo-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 40px;
+}
+.hero-split .hero-logo-display .logo-text-large {
+  font-size: 5rem;
+  font-weight: 800;
+  color: rgba(46, 72, 153, 0.8);
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  text-shadow: 0 5px 15px rgba(46, 72, 153, 0.2);
+  transform: rotate(-5deg);
+  white-space: nowrap;
+}
+
+.login-page .bg-light-blue {
+  background-color: #DBEBFA !important;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+.login-page .login-logo-large {
+  width: 200px !important;
+  height: auto !important;
+  -o-object-fit: contain;
+     object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+.login-page .login-form-container {
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  background-color: white;
+}
+.login-page .custom-input {
+  background-color: #DBEBFA !important;
+  border: 1px solid rgba(46, 72, 153, 0.2) !important;
+  padding: 12px !important;
+  border-radius: 8px !important;
+  color: #333 !important;
+}
+.login-page .custom-input::-moz-placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+.login-page .custom-input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+.login-page .custom-input:focus {
+  background-color: #DBEBFA !important;
+  border-color: #2E4899 !important;
+  box-shadow: 0 0 0 0.2rem rgba(46, 72, 153, 0.2) !important;
+  outline: none;
+}
+.login-page .btn-primary-custom {
+  background-color: #2E4899 !important;
+  color: #ffffff !important;
+  border: none !important;
+  padding: 14px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  display: block !important;
+  width: 100% !important;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.login-page .btn-primary-custom:hover {
+  background-color: #1a2d66 !important;
+  color: #ffffff !important;
+}
+.login-page a {
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+  display: inline-block;
+}
+.login-page a:hover {
+  text-decoration: underline !important;
+  opacity: 0.8;
+}

@@ -1,0 +1,4 @@
+En el presente proyecto, se empleó la metodología BEM (Block, Element, Modifier)
+por su capacidad de crear componentes independientes y reutilizables. Esto,
+facilita la escalabilidad del proyecto SmartBudget y la lectura del código por
+parte de otros desarrolladores, evitando asíconflictos de especificidad en CSS.
